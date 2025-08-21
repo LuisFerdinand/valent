@@ -57,7 +57,7 @@ const Hero = () => {
                         <div className="w-64 h-64 lg:w-96 lg:h-96 bg-secondary-500 bg-opacity-10 rounded-full absolute -bottom-4 -right-4 animate-pulse" style={{ animationDelay: '1s' }}></div>
                         <div className="relative w-64 h-64 lg:w-96 lg:h-96 bg-gradient-primary rounded-full border-4 border-primary-300 shadow-2xl overflow-hidden">
                             <img 
-                                src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                                src="assets/profile.jpeg" 
                                 alt="Valentino Wiyoto - Professional Portrait" 
                                 className="w-full h-full object-cover"
                             />

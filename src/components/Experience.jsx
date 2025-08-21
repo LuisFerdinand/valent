@@ -19,7 +19,7 @@ const Experience = () => {
             company: "Universitas Mercu Buana",
             position: "Research Student",
             period: "2020 - 2024",
-            location: "Tangerang, Banten",
+            location: "Jakarta Barat, Indonesia",
             description: "Conducted comprehensive thesis research on the influence of motivation, discipline, and work environment on employee performance, offering valuable insights into optimizing HR strategies.",
             achievements: [
                 "Achieved GPA of 3.78 in Economics & Business (HR Focus)",
@@ -75,13 +75,15 @@ const Experience = () => {
                                     </div>
                                     <div className="flex-grow bg-gradient-to-r from-gray-900 to-gray-800 rounded-xl p-8 border border-primary-700 hover:border-primary-500 transition-all duration-300">
                                         <div className="flex flex-col md:flex-row md:items-center md:justify-between mb-4">
-                                            <div>
-                                                <h4 className="text-xl font-semibold text-white mb-1">{exp.position}</h4>
-                                                <h5 className="text-primary-400 font-medium text-lg">{exp.company}</h5>
-                                            </div>
-                                            <div className="text-right md:text-left mt-2 md:mt-0">
-                                                <p className="text-primary-300 font-medium">{exp.period}</p>
-                                                <p className="text-gray-400 text-sm">{exp.location}</p>
+                                            <div className="flex">
+                                                <div>
+                                                    <h4 className="text-xl font-semibold text-white mb-1">{exp.position}</h4>
+                                                    <h5 className="text-primary-400 font-medium text-lg">{exp.company}</h5>
+                                                </div>
+                                                <div className="text-right md:text-left mt-2 md:mt-0">
+                                                    <p className="text-primary-300 font-medium">{exp.period}</p>
+                                                    <p className="text-gray-400 text-sm">{exp.location}</p>
+                                                </div>
                                             </div>
                                         </div>
                                         <p className="text-gray-300 mb-6 leading-relaxed">{exp.description}</p>

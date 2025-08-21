@@ -8,7 +8,7 @@ const About = () => {
                         <div className="relative">
                             <div className="absolute inset-0 bg-primary-500 rounded-lg transform rotate-6"></div>
                             <img 
-                                src="https://images.unsplash.com/photo-1556157382-97eda2d62296?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" 
+                                src="assets/about.jpg"
                                 alt="Professional workspace" 
                                 className="relative rounded-lg shadow-xl w-full max-w-md object-cover h-80"
                             />
